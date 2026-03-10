@@ -1,0 +1,336 @@
+algorithm;алгоритм
+compiler;компилятор
+variable;переменная
+network;сеть
+database;база данных
+processor;процессор
+access;доступ
+according to;согласно, в соответствии с
+accurate;точный
+achieve;достигать
+acknowledge;признавать, допускать
+acquire;приобретать
+add;добавлять
+advance;продвижение
+advantage;преимущество
+affect;влиять
+aim;цель, ставить своей целью
+allow;позволять
+also;также
+alternative;альтернатива
+although;хотя
+among;среди, между
+analysis;анализ
+analyze;анализировать
+announce;объявлять
+app;приложение
+apparent;явный, очевидный
+appear;появляться, возникать
+application;применение
+apply;применять
+approach;подход
+appropriate;подходящий
+area;область, поверхность
+artificial;искусственный
+at least;по крайней мере
+at the expense of;за счет
+attempt;попытка
+available;доступный
+avoid;избегать
+backup;резервная копия
+barrier;барьер
+basic;основной
+benefit;выгода, польза
+bound;связывать
+capable;способный
+capacity;емкость, объем
+capture;захват, поймать
+carry out;выполнять
+cause;быть причиной, вызывать
+certain;определенный
+challenge;вызов, проблема
+channel;канал
+character;характер, символ, персонаж, знак
+characteristic;характеристика
+characterize;характеризовать
+classify;классифицировать
+combine;объединять
+common;общий
+commonly;обычно
+compare;сравнивать
+comparison;сравнение
+competitive;конкурентный, конкурентоспособный
+complete;завершать
+completely;полностью
+component;компонент
+compose;составлять
+concern;касаться, относиться
+condition;условие
+conduct;проводить
+confirm;подтверждать
+connection;соединение
+consider;считать, полагать
+considerable;значительный
+consist of;состоять из
+construction;конструкция, строение
+contain;содержать в себе
+control;управление, контролировать
+correct;правильный, исправлять
+correspond to;соответствовать
+create;создавать
+criteria;критерий
+currently;в настоящее время
+customer;клиент, заказчик
+damage;ущерб, вред
+dangerous;опасный
+database;база данных
+decade;десятилетие
+decrease;уменьшение, уменьшить
+defect;дефект
+define;определять
+defined;описанный, определенный
+definition;определение
+deletion;удаление
+department;отдел
+depend on;зависеть от
+describe;описывать
+design;разрабатывать
+detect;обнаруживать
+detection;обнаружение
+determination;определение
+determine;определять
+develop;развиваться
+developer;разработчик
+development;развитие
+device;устройство, прибор
+direct;направлять
+direction;направление
+directly;прямо
+disadvantage;недостаток
+discover;обнаруживать, открывать
+discovery;открытие
+disk drive;дисковод
+distribution;распределение
+diverse;разнообразный
+divide;делить
+due to;из-за
+duration;продолжительность
+effect;эффект
+effort;попытка
+elaborate;сложный, разрабатывать
+eliminate;устранять, исключать
+emerge;появляться, возникать
+emphasize;подчеркнуть
+employ;использовать, применять
+enable;давать возможность
+encourage;поощрять, воодушевлять
+enhancement;улучшение, усовершенствование
+equipment;оборудование
+equipped;оснащенный, оборудованный
+essential;необходимый
+establish;устанавливать
+estimate;оценивать
+evidence;доказательство, свидетельство
+examine;проверять, обследовать
+execute the program;выполнять программу
+expected;ожидаемый, предполагаемый
+experience;опыт, испытывать
+exploit;разрабатывать
+external;внешний
+failure;неудача
+false;ложный
+fan;вентилятор
+feature;особенность, черта
+field;поле, область
+figure;рисунок
+flexible;гибкий
+flow;поток, течь
+frequency;частота
+function;функция, назначение
+functional;функциональный
+fundamental;основной
+furthermore;более того
+generally;вообще, обычно, как правило
+generate;производить
+generation;поколение
+go over;перебирать
+guide;руководство, направлять
+handle;управлять
+handle the information;обрабатывать информацию
+hardware;аппаратное обеспечение
+hold information;хранить информацию
+however;однако
+identify;распознавать
+image;изображение, образ, отображать
+improve;улучшать
+improvement;улучшение
+include;включать, содержать в себе
+increase;увеличение, увеличивать
+independent;независимый
+industry;промышленность
+innovation;инновация, новшество
+inside;внутри
+integrate;объединять
+intend;намереваться
+interact with;взаимодействовать с
+interaction;взаимодействие
+interchangeable;взаимозаменяемый
+interference;вмешательство
+internal;внутренний
+invent;изобретать
+invention;изобретение
+involve;включать
+issue;проблема
+key;ключевой, основной
+keyword;ключевое слово
+launch the application;запускать приложение
+layer;слой, уровень
+link;ссылка, связывать
+location;местонахождение
+maintain;поддерживать
+manage;управлять
+manipulate;манипулировать, воздействовать
+manufacture;производить
+means;средство
+measure;измерять
+measurement;параметр
+mechanism;механизм, устройство
+medium;средний, промежуточный
+method;метод
+moreover;более того
+network;сеть
+notion;понятие, идея
+numerical;числовой, цифровой
+observe;наблюдать
+obtain;получить
+obviously;очевидно
+occur;происходить
+on the one hand;с одной стороны
+on the other hand;с другой стороны
+organization;организация, структура
+OS;операционная система
+otherwise;иначе
+outcome;результат, последствие
+output;выход, выпускать
+overall;общий, полный
+overcome;преодолеть
+overlap;перекрытие, частично совпадать
+overview;общий обзор
+particular;особенный, частный
+pattern;модель, шаблон
+percentage;доля, процент
+perform;выполнять
+performance;выполнение
+permit;разрешать
+precise;точный
+predict;предсказывать
+preserve;сохранять
+pressure;давление, напряжение
+prevent;предотвращать
+primarily;главным образом
+primary;основной, главный
+principle;принцип
+procedure;процедура
+process;процесс
+proliferation;распространение
+property;свойство
+prove;доказывать
+provide;обеспечивать
+pull out;вытащить
+quality;качество
+query;запрос
+raise;повышение, увеличение
+RAM;оперативная память
+range;диапазон
+rapid;быстрый
+rate;скорость
+reach;достигать
+receive;получать
+record;запись, записывать
+reduce;сокращать
+refer to;ссылаться на
+reject;отвергать
+related;связанный
+related to;относящийся к
+relationships;взаимоотношения
+release;выпускать
+reliable;надежный, достоверный
+rely on;полагаться на
+remain;оставаться
+remove;удалять
+replace;заменять
+report;отчет, сообщать
+represent;представлять, изображать
+require;требовать
+requirement;требование
+research;исследование, исследовать
+respond;отвечать, реагировать
+result;результат
+result in;приводить к
+retrieval;поиск, восстановление
+running process;текущий процесс
+sampling;выборка
+schedule;расписание, график
+science;наука
+scientific;научный
+scientist;ученый
+search;поиск, искать
+search engine;поисковая система
+sensible;разумно
+separate;отдельный, разъединять
+series;серия, ряд
+shorten;сокращать
+significant;значительный
+simplify;упрощать
+since;так как
+software;программное обеспечение
+solution;решение
+solve;решить
+sophisticated;сложный
+source;источник
+state;утверждать
+statistics;статистика
+storage;хранение
+structural;структурный
+structure;структура
+subsequent;последующий
+successful;успешный
+sufficient;достаточный
+suggest;предлагать
+support;поддержка, поддерживать
+surface;поверхность
+surround;окружать
+systematize;систематизировать
+tangible;материальный
+target;цель
+technical;технический
+technique;техника, способ
+technology;технология
+tend to;иметь тенденцию
+term;термин
+theory;теория
+therefore;поэтому, следовательно
+though;хотя
+through;через, посредством
+thus;таким образом
+tool;инструмент
+towards;к, в направлении
+transmit;передавать
+typically;типично
+utilize;использовать
+vague;расплывчатый
+variety;разнообразие
+various;различный
+varying;переменный
+via;путём, через
+vital;жизненно важный
+volatile;изменчивый
+volume;объем
+wave;волна, сигнал
+way;способ
+whereas;в то время как
+whether;ли
+widespread;широко распространенный
+wireless;беспроводной
+within;в пределах, внутри
+word processor;текстовый редактор
